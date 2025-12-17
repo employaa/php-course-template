@@ -65,7 +65,7 @@ $grade = [3, 5, 2, 5, 2];
     <h2>3. Операции со строками</h2>
     <?php
     $greeting = "дарау, ". $name . "!";
-    $ageInfo = "Тебе $age лет;
+    $ageInfo = "Тебе $age лет";
     $upperName = mb_strtoupper($name);
     $nameLength = mb_strlen($name);
     ?>

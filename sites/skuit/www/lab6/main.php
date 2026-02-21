@@ -53,4 +53,104 @@ $prices = [
     </div>
     <?php } ?>
 </div>
+
+<?php
+$products2 = [
+    "мэллстрой", "кислость", "вкусность", "мурино", "фог", "пт", "фейзы", "бкб", "мом", "мкб"
+];
+$prices2 = [
+    "450", "250", "550", "1800", "950", "12000", "1100", "2500", "5000", "150"
+]
 ?>
+<div class="product-list">
+    <h2>Товары и цены</h2>
+
+    <?php for ($i = 0; $i < count($products2); $i++) { ?>
+    <div class="product-card">
+        <div class="product-name"><?= $products2[$i]?></div>
+    <div class="product-price"><?= $prices2[$i]?> ₽</div>
+    </div>
+<?php } ?>
+</div>
+
+<?php
+$items = [
+    ['мк', 170],
+    ['вк', 300],
+    ['дровка', 250],
+    ['мипо', 180],
+    ['дк', 170],
+    ['пудж', 280],
+    ['сф', 100],
+    ['сф Big', 300],
+    ['рингмастер', 720],
+    ['бистмастер', 300]
+]
+?>
+
+<div class="product-list">
+    <h2>Товары и цены 3 </h3>
+
+    <?php foreach ($items as $item) { ?>
+    <div class="product-card">
+        <div class="product-name"><?= $item[0]?></div>
+        <div class="product-price"><?= $item[1]?></div>
+    </div>
+<?php } ?>
+</div>
+<?php
+$goods = [
+    ['name' => 'луна', 'price' => 100],
+    ['name' => 'венга', 'price' => 150],
+    ['name' => 'морф', 'price' => 400],
+    ['name' => 'урса', 'price' => 500],
+    ['name' => 'пл', 'price' => 2100],
+    ['name' => 'акс', 'price' => 2500],
+    ['name' => 'динозавр', 'price' => 80],
+    ['name' => 'тайд', 'price' => 80],
+    ['name' => 'легионка', 'price' => 180],
+    ['name' => 'бист', 'price' => 200],
+]
+?>
+
+<div class="product-list">
+    <h2>Товары и цены 4 </h3>
+
+    <?php foreach ($goods as $item) { ?>
+    <div class="product-card">
+        <div class="product-name"><?= $item['name']?></div>
+        <div class="product-price"><?= $item['price']?></div>
+    </div>
+<?php } ?>
+</div>
+<?php
+$goodsRandom = [];
+for ($i = 0; $i < 100; $i++) {
+ $goodsRandom []= ['name' => $products[array_rand($products)], 'price' => $prices[array_rand($prices)]];
+}
+
+?>
+<div class="product-list">
+    <h2>Товары и цены 5 </h3>
+
+    <?php foreach ($goodsRandom as $item) { ?>
+    <div class="product-card">
+        <div class="product-name"><?= $item['name']?></div>
+        <div class="product-price"><?= $item['price']?></div>
+    </div>
+<?php } ?>
+</div>
+<?php
+?>
+<div class="product-list">
+    <h2>Товары и цены 6</h3>
+
+    <?php foreach ($goodsRandom as $item) { ?>
+        <?php if (($item['price'] > 10000) and ($item['price'] < 15000)){?>
+    <div class="product-card">
+        <div class="product-name"><?= $item['name']?></div>
+        <div class="product-price"><?= $item['price']?></div>
+       </div>
+    <?php } ?>
+<?php } ?>
+</div>
